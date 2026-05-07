@@ -1,0 +1,45 @@
+body {
+    background-color:hsl(47, 88%, 63%);
+}
+
+.container {
+    background-color:#ffffff;
+    width:300px;
+    margin:60px auto;
+    padding:20px;
+    border: 1px solid black;
+    border-radius:15px;
+    box-shadow:7px 7px;
+}
+
+.img {
+    width:100%;
+    border-radius:7px;
+    margin-bottom: 10px;
+}
+
+span {
+    background-color:hsl(47, 88%, 63%);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-family: "figtree";
+    font-weight: 800;
+}
+h2{
+    font-family: "figtree";
+}
+p{
+    font-family: "figtree";
+}
+ .text{
+    color: hsl(0, 0%, 42%);
+ }
+
+h2:hover {
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
+}
+.container .second {
+    display: flex;
+    gap: 10px;
+}
